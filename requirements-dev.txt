@@ -1,0 +1,18 @@
+# Optional, development-only tools (code formatting / linting).
+# NOT required to reproduce the manuscript's results -- install only if
+# you intend to modify and re-lint the source code.
+#
+#   pip install -r requirements.txt -r requirements-dev.txt
+
+black==26.5.1
+pylint==4.0.6
+isort==8.0.1
+
+# Transitive dependencies of the tools above
+astroid==4.0.4
+dill==0.4.1
+mccabe==0.7.0
+mypy-extensions==1.1.0
+pathspec==1.1.1
+platformdirs==4.10.0
+tomlkit==0.15.0

@@ -1,0 +1,56 @@
+# Runtime dependencies for the Hidropixel pluvial-flood modelling pipeline
+# (Herpoel et al., submitted to HESS). Tested with Python 3.11.
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Development-only tools (linters/formatters) are listed separately in
+# requirements-dev.txt and are NOT required to reproduce the results.
+
+# --- Geospatial ---
+affine==2.4.0
+geopandas==1.1.4
+pyogrio==0.13.0
+pyproj==3.7.2
+rasterio==1.4.4
+shapely==2.1.2
+whitebox==2.3.6      # Python wrapper for WhiteboxTools (Lindsay, 2016); see README
+                      # "Installation" for the separate WhiteboxTools binary download
+
+# --- Data processing ---
+numpy==1.26.4
+pandas==2.3.3
+openpyxl==3.1.5
+scipy==1.17.1         # used by the Tc extraction / Savitzky-Golay smoothing step
+                       # (Sect. 2.5.3); not exercised by the 3 scripts in this drop
+
+# --- Scientific computing / performance ---
+numba==0.65.1          # JIT-compiles the SCS-CN / travel-time inner loops
+joblib==1.5.3           # parallel event processing (see config.N_WORKERS)
+
+# --- Visualization ---
+matplotlib==3.11.0
+pillow==12.2.0
+
+# --- Transitive dependencies pinned for exact reproducibility ---
+# (installed automatically by the packages above; listed explicitly so
+# that `pip install -r requirements.txt` reproduces the exact environment
+# the results were produced with)
+attrs==26.1.0
+certifi==2026.6.17
+click==8.4.2
+click-plugins==1.1.1.2
+cligj==0.7.2
+colorama==0.4.6
+contourpy==1.3.3
+cycler==0.12.1
+et-xmlfile==2.0.0
+fonttools==4.63.0
+kiwisolver==1.5.0
+llvmlite==0.47.0
+packaging==26.2
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+six==1.17.0
+tzdata==2026.2

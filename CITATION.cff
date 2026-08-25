@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the associated article (preferred-citation below) and this software repository."
+title: "Hidropixel-pluvial-flood"
+type: software
+authors:
+  - family-names: Herpoel
+    given-names: Matthieu
+    affiliation: "TERRA Teaching and Research Centre, Gembloux Agro-Bio Tech, University of Liège"
+    email: herpoel.matthieu.pro@gmail.com
+  - family-names: Baert
+    given-names: Pierre
+    affiliation: "TERRA Teaching and Research Centre, Gembloux Agro-Bio Tech, University of Liège"
+  - family-names: Bielders
+    given-names: Charles
+    affiliation: "Earth and Life Institute, Université catholique de Louvain"
+  - family-names: Swerts
+    given-names: Gilles
+    affiliation: "TERRA Teaching and Research Centre, Gembloux Agro-Bio Tech, University of Liège"
+  - family-names: Degré
+    given-names: Aurore
+    affiliation: "TERRA Teaching and Research Centre, Gembloux Agro-Bio Tech, University of Liège"
+repository-code: "https://github.com/Matthhrp/Hidropixel-pluvial-flood"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22095185"
+    description: "Zenodo archive of the code"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "High-resolution mapping of pluvial flooding in ungauged agricultural catchments"
+  authors:
+    - family-names: Herpoel
+      given-names: Matthieu
+    - family-names: Baert
+      given-names: Pierre
+    - family-names: Bielders
+      given-names: Charles
+    - family-names: Swerts
+      given-names: Gilles
+    - family-names: Degré
+      given-names: Aurore
+  journal: "Hydrology and Earth System Sciences (HESS), EGUsphere [preprint]"
+  doi: "10.5194/egusphere-2026-2511"
+  start: "1"
+  end: "44"
+  year: 2026
+  notes: "Discussion paper, in review for HESS"
